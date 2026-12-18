@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[36,)"
+license="MIT"
+
+[[mods]]
+modId="chestshop"
+version="1.0.0"
+displayName="Chest Shop"
+authors="You"
+description='''
+A chest-GUI shop that sells every item in the game, modded items included.
+Prices are in dollars ($). Open it with /shop.
+Works on the server only: players do not need the mod installed.
+'''
+
+[[dependencies.chestshop]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.16.5]"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.chestshop]]
+    modId="forge"
+    mandatory=true
+    versionRange="[36,)"
+    ordering="NONE"
+    side="BOTH"
